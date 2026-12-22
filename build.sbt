@@ -5,7 +5,7 @@ import sbtheader.FileType
 import sbtheader.HeaderPlugin.autoImport.HeaderPattern.commentBetween
 import sbtheader.LineCommentCreator
 
-ThisBuild / scalaVersion := "2.12.21"
+ThisBuild / scalaVersion := "2.13.18"
 
 lazy val `sbt-maven-plugin` = project
   .in(file("."))
@@ -54,7 +54,7 @@ Global / onLoad := (Global / onLoad).value.andThen { s =>
   s
 }
 
-crossScalaVersions := Seq("2.12.21", "3.9.0")
+crossScalaVersions := Seq("2.13.18", "3.9.0")
 
 scalacOptions ++= {
   scalaBinaryVersion.value match {
